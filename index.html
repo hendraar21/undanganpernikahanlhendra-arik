@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#382017">
+<title>Arik Rahma & Hendra Mukti K — Undangan Pernikahan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<audio id="weddingMusic" src="assets/music.mp3" loop preload="none"></audio>
+<section class="cover" id="cover">
+<div class="cover-frame">
+<div class="gunungan" aria-hidden="true">♧</div>
+<p class="eyebrow">UNDANGAN PERNIKAHAN</p>
+<p class="bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+<h1 class="couple-names">
+    <span class="name">Arik Rahma</span>
+    <span class="ampersand">&amp;</span>
+    <span class="name">Hendra Mukti K</span>
+</h1>
+<p class="date">28 DESEMBER 2026</p>
+<div class="guest">
+<p>Kepada Yth.</p>
+<h2 id="guestName">Memuat nama tamu...</h2>
+<p>Dengan hormat, kami mengundang Anda untuk hadir di hari bahagia kami.</p>
+</div>
+<button class="btn btn-gold" id="openInvitation">
+Buka Undangan
+</button>
+<p class="tiny">
+Mohon maaf apabila terdapat kesalahan penulisan nama dan gelar.
+</p>
+</div>
+</section>
+<div id="invitation" class="is-hidden">
+<header class="site-header">
+<a class="brand" href="#home">Arik <span>&amp;</span> Hendra</a>
+<button class="music-toggle" id="musicToggle" aria-label="Putar atau jeda musik">♫</button>
+</header>
+<main>
+<section class="hero section" id="home"><div class="ornament"></div><p class="eyebrow">THE WEDDING OF</p><h2>Arik <span>&amp;</span> Hendra</h2><p class="date">28 Desember 2026</p>
+<img class="hero-image" src="assets/foto-utama.jpg" alt="Foto prewedding Arik dan Hendra">
+<p class="intro">Dengan memohon rahmat dan ridho Tuhan Yang Maha Esa, kami bermaksud menyelenggarakan pernikahan kami.</p></section>
+<section class="section couple" id="mempelai"><p class="eyebrow">KEDUA MEMPELAI</p><h2>Dengan penuh kebahagiaan</h2>
+<div class="couple-grid"><article class="person"><img src="assets/foto-arik.jpg" alt="Arik Rahma"><h3>Arik Rahma</h3><p>Putri dari Bapak [Soeyanto / Pioneer] &amp; Ibu [Sofiatul Muawanah]</p></article>
+<div class="ampersand">&amp;</div><article class="person"><img src="assets/foto-hendra.jpg" alt="Hendra Mukti K"><h3>Hendra Mukti K</h3><p>Putra dari Bapak [Kosiswanto] &amp; Ibu [Mukti Ningsih]</p></article></div></section>
+<section class="section countdown-section"><p class="eyebrow">SAVE THE DATE</p><h2>Menuju Hari Bahagia</h2>
+<div class="countdown"><div><strong id="days">00</strong><span>Hari</span></div><div><strong id="hours">00</strong><span>Jam</span></div><div><strong id="minutes">00</strong><span>Menit</span></div><div><strong id="seconds">00</strong><span>Detik</span></div></div></section>
+<section class="section events" id="acara"><p class="eyebrow">WAKTU &amp; TEMPAT</p><h2>Rangkaian Acara</h2>
+<div class="event-grid"><article class="event-card"><div class="mini-gunungan">♧</div><h3>Akad Nikah</h3><p>Senin, 28 Desember 2026</p><p>[Pukul 08.00 WIB]</p><p>[Jl Hayam Wuruk 01 (blok h-13), Gondanglegi Wetan Belakang stadion Gondanglegi, timur RSI]</p></article>
+<article class="event-card"><div class="mini-gunungan">♧</div><h3>Resepsi</h3><p>Senin, 28 Desember 2026</p><p>[Pukul 08.00 WIB]</p><p>[Jl Hayam Wuruk 01 (blok h-13), Gondanglegi Wetan Belakang stadion Gondanglegi, timur RSI]</p></article></div>
+<a class="btn btn-outline"
+    id="mapsLink"
+    href="https://maps.app.goo.gl/5W3LcBQXRc8ooLTr6"
+    target="_blank"
+    rel="noopener noreferrer">
+    Lihat Lokasi Google Maps
+ </a>
+ </section>
+<section class="section" id="galeri"><p class="eyebrow">OUR MOMENTS</p><h2>Galeri Foto</h2><div class="gallery">
+<img src="assets/galeri-1.jpg" alt="Foto prewedding 1"><img src="assets/galeri-2.jpg" alt="Foto prewedding 2"><img src="assets/galeri-3.jpg" alt="Foto prewedding 3"></div></section>
+<section class="section gift" id="hadiah"><p class="eyebrow">TANDA KASIH</p><h2>Hadiah Pernikahan</h2><p>Doa restu Anda merupakan hadiah terindah bagi kami. Bagi yang ingin berbagi tanda kasih, dapat melalui:</p>
+<div class="bank-card"><h3>[Shopee Pay]</h3><p class="account" id="accountNumber">083835725994</p><p>a.n. [Arik Rahmawati]</p><button class="btn btn-outline" id="copyAccount">Salin Nomor Rekening</button></div>
+<img class="qr-image" src="assets/qr-bank.png" alt="QR transfer bank atau QRIS"><p class="tiny">Pastikan QR yang dipasang merupakan kode resmi dan sudah diuji sebelum undangan dibagikan.</p></section>
+<section class="section" id="rsvp"><p class="eyebrow">KONFIRMASI KEHADIRAN</p><h2>RSVP</h2>
+    <form class="form" id="rsvpForm">
+    
+        <label>
+            Nama
+            <input name="name" id="rsvpName" required>
+        </label>
+    
+        <label>
+            Konfirmasi kehadiran
+            <select name="attendance" required>
+                <option value="">Pilih jawaban</option>
+                <option value="Hadir">Hadir</option>
+                <option value="Belum dapat hadir">
+                    Belum dapat hadir
+                </option>
+            </select>
+        </label>
+    
+        <label>
+            Jumlah tamu
+            <input
+                name="guests"
+                type="number"
+                min="1"
+                max="10"
+                value="1"
+                required>
+        </label>
+    
+        <button class="btn btn-gold" type="submit">
+            Kirim Konfirmasi
+        </button>
+    
+    </form>
+    
+    <iframe
+        name="rsvpFrame"
+        id="rsvpFrame"
+        style="display:none;">
+    </iframe>
+    
+    <p class="tiny" id="rsvpStatus">
+        Silakan konfirmasi kehadiran Anda.
+    </p>
+    
+    <div id="rsvpList" class="messages">
+        Memuat daftar RSVP...
+    </div>
+    
+<section class="section" id="daftar-tamu">
+    <p class="eyebrow">DAFTAR TAMU</p>
+    <h2>Daftar Tamu Undangan</h2>
+    <p>Nama-nama tamu undangan kami</p>
+
+    <div id="guestList">
+        Memuat daftar tamu...
+    </div>
+</section>
+
+<section class="section" id="ucapan">
+    <p class="eyebrow">DOA &amp; UCAPAN</p>
+    <h2>Buku Tamu</h2>
+
+    <form class="form" id="guestbookForm"
+      method="POST"
+      target="ucapanFrame">
+        <label>
+            Nama
+            <input name="name" id="bookName" required>
+        </label>
+
+        <label>
+            Ucapan dan doa
+            <textarea name="message" rows="4" required></textarea>
+        </label>
+
+        <button class="btn btn-gold" type="submit">
+            Kirim Ucapan
+        </button>
+    </form>
+
+<iframe name="ucapanFrame"
+    id="ucapanFrame"
+    style="display:none;">
+</iframe>
+
+    <div id="guestbookMessages" class="messages">
+        <p class="tiny">
+            Ucapan akan ditampilkan setelah database dihubungkan.
+        </p>
+    </div>
+</section>
+</main><footer class="footer"><div class="ornament"></div><h2>Arik <span>&amp;</span> Hendra</h2><p>Merupakan kebahagiaan bagi kami apabila Anda berkenan hadir dan memberikan doa restu.</p><p class="date">28 DESEMBER 2026</p></footer></div>
+<script src="script.js"></script>
+<script>
+const API_URL = "https://script.google.com/macros/s/AKfycbxz2FWUKc6jEt5vUBTkOI2CQHNA0RUJsEU0XRKl_qeEM8njiUkOFS7wOh4aBMjFqT0L/exec";
+
+
+ // ==========================================
+ // MENAMPILKAN DAFTAR RSVP
+ // ==========================================
+
+ function loadRSVP() {
+
+const container = document.getElementById("rsvpList");
+if (!container) return;
+container.textContent = "Memuat daftar RSVP...";
+
+// Callback untuk menerima data dari Google Apps Script
+window.tampilkanRSVP = function(data) {
+
+    container.replaceChildren();
+
+    if (data && data.error) {
+        container.textContent =
+            "Gagal memuat RSVP: " + data.error;
+        return;
+    }
+
+    // Code.gs mengembalikan objek dengan property daftar
+    if (!data || !Array.isArray(data.daftar) ||
+        data.daftar.length === 0) {
+
+        container.textContent =
+            "Belum ada konfirmasi kehadiran.";
+
+        return;
+    }
+
+    data.daftar.forEach(item => {
+
+        const card = document.createElement("div");
+        card.className = "guest-row";
+
+        const content = document.createElement("div");
+
+        const nama = document.createElement("strong");
+        nama.textContent = item.nama || "Tamu";
+
+        const kehadiran = document.createElement("p");
+        kehadiran.textContent =
+            "Kehadiran: " + (item.kehadiran || "-");
+
+        const jumlah = document.createElement("p");
+        jumlah.textContent =
+            "Jumlah tamu: " + (item.jumlah || 0);
+
+        content.append(nama, kehadiran, jumlah);
+        card.appendChild(content);
+
+        container.appendChild(card);
+
+    });
+
+};
+
+// Mengambil data RSVP dari Google Apps Script
+const script = document.createElement("script");
+
+script.src = API_URL +
+    "?action=rsvp&callback=tampilkanRSVP";
+
+script.onerror = function() {
+    container.textContent =
+        "Daftar RSVP gagal dimuat.";
+};
+
+document.body.appendChild(script);
+}
+
+
+// ==========================================
+// MENGIRIM RSVP KE GOOGLE SPREADSHEET
+// ==========================================
+
+const rsvpForm = document.getElementById("rsvpForm");
+const rsvpFrame = document.getElementById("rsvpFrame");
+const rsvpStatus = document.getElementById("rsvpStatus");
+
+rsvpForm.addEventListener("submit", function(e) {
+
+e.preventDefault();
+
+const form = this;
+const button = form.querySelector("button[type='submit']");
+
+if (form.dataset.sending === "true") return;
+
+form.dataset.sending = "true";
+
+button.disabled = true;
+button.textContent = "Mengirim...";
+
+rsvpStatus.textContent =
+    "Mengirim konfirmasi kehadiran...";
+
+form.action = API_URL;
+form.method = "POST";
+form.target = "rsvpFrame";
+
+// Perintah penyimpanan RSVP
+const hiddenAction = document.createElement("input");
+
+hiddenAction.type = "hidden";
+hiddenAction.name = "action";
+hiddenAction.value = "addRsvp";
+
+form.appendChild(hiddenAction);
+
+// Menunggu iframe selesai menerima respons
+rsvpFrame.addEventListener("load", function selesai() {
+
+    form.dataset.sending = "false";
+
+    button.disabled = false;
+    button.textContent = "Kirim Konfirmasi";
+
+    hiddenAction.remove();
+
+    rsvpStatus.textContent =
+        "Konfirmasi telah dikirim. Terima kasih atas jawaban Anda!";
+
+    form.reset();
+
+    // Memperbarui daftar RSVP
+    loadRSVP();
+
+}, { once: true });
+
+// Mengirim formulir
+form.submit();
+
+});
+
+
+// ==========================================
+// MEMUAT RSVP SAAT HALAMAN DIBUKA
+// ==========================================
+
+loadRSVP();
+
+
+// MENAMPILKAN UCAPAN DARI SPREADSHEET
+function loadUcapan() {
+    const container = document.getElementById("guestbookMessages");
+
+    if (!container) return;
+
+    container.textContent = "Memuat ucapan...";
+
+    window.tampilkanUcapan = function(data) {
+        container.replaceChildren();
+
+        if (data && data.error) {
+    container.textContent =
+        "Gagal memuat ucapan: " + data.error;
+    return;
+}
+
+if (!Array.isArray(data) || data.length === 0) {
+    container.textContent = "Belum ada ucapan.";
+    return;
+}
+
+        data.forEach(item => {
+            const card = document.createElement("div");
+            card.className = "guest-row";
+
+            const content = document.createElement("div");
+
+            const nama = document.createElement("strong");
+            nama.textContent = item.nama;
+
+            const pesan = document.createElement("p");
+            pesan.textContent = item.pesan;
+
+            content.append(nama, pesan);
+            card.appendChild(content);
+            container.appendChild(card);
+        });
+    };
+
+    const script = document.createElement("script");
+    script.src = API_URL +
+        "?action=ucapan&callback=tampilkanUcapan";
+
+    script.onerror = function() {
+        container.textContent = "Ucapan gagal dimuat.";
+    };
+
+    document.body.appendChild(script);
+}
+
+
+// MENGIRIM UCAPAN KE SPREADSHEET
+document.getElementById("guestbookForm")
+    .addEventListener("submit", function(e) {
+
+        e.preventDefault();
+
+        const form = this;
+        const button = form.querySelector("button[type='submit']");
+        const status = document.getElementById("guestbookMessages");
+        const frame = document.getElementById("ucapanFrame");
+
+        if (form.dataset.sending === "true") return;
+
+        form.dataset.sending = "true";
+        button.disabled = true;
+        button.textContent = "Mengirim...";
+
+        form.action = API_URL;
+        form.method = "POST";
+        form.target = "ucapanFrame";
+
+        // Menambahkan perintah penyimpanan
+        const hiddenAction = document.createElement("input");
+        hiddenAction.type = "hidden";
+        hiddenAction.name = "action";
+        hiddenAction.value = "addUcapan";
+        form.appendChild(hiddenAction);
+
+        // Menunggu respons dari Google Apps Script
+        frame.addEventListener("load", function selesaiMengirim() {
+
+            form.reset();
+            form.dataset.sending = "false";
+
+            button.disabled = false;
+            button.textContent = "Kirim Ucapan";
+
+            hiddenAction.remove();
+
+            status.textContent = "Memuat daftar ucapan...";
+
+            loadUcapan();
+
+        }, { once: true });
+
+        // Mengirim formulir
+        form.submit();
+
+    });
+
+
+// Mengambil nama tamu dari link undangan
+function loadGuestName() {
+    const params = new URLSearchParams(window.location.search);
+    const nama = params.get("to");
+
+    const guestName = document.getElementById("guestName");
+
+    if (nama) {
+        guestName.textContent = nama;
+    } else {
+        guestName.textContent = "Tamu Undangan";
+    }
+}
+
+// Mengambil daftar tamu dari Google Spreadsheet
+async function loadGuestList() {
+    const container = document.getElementById("guestList");
+
+    if (!container) return;
+
+    container.textContent = "Memuat daftar tamu...";
+
+    try {
+        const response = await fetch(API_URL);
+
+        if (!response.ok) {
+            throw new Error("HTTP Error: " + response.status);
+        }
+
+        const tamu = await response.json();
+
+        if (!Array.isArray(tamu)) {
+            throw new Error(tamu.error || "Format data tidak sesuai");
+        }
+
+        container.replaceChildren();
+
+        if (tamu.length === 0) {
+            container.textContent = "Belum ada daftar tamu.";
+            return;
+        }
+
+        tamu.forEach((item, index) => {
+            const row = document.createElement("div");
+            row.className = "guest-row";
+
+            const number = document.createElement("span");
+            number.textContent = (item.nomor || index + 1) + ". ";
+
+            const name = document.createElement("span");
+            name.textContent = item.nama;
+
+            row.append(number, name);
+            container.appendChild(row);
+        });
+
+    } catch (error) {
+        console.error("Gagal memuat daftar tamu:", error);
+        container.textContent = "Daftar tamu belum dapat dimuat.";
+    }
+}
+
+// Jalankan ketika halaman dibuka
+document.addEventListener("DOMContentLoaded", function() {
+    loadGuestName();
+    loadGuestList();
+    loadUcapan();
+    loadRSVP();
+});
+</script>
+</body></html>
